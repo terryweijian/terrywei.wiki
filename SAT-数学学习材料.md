@@ -135,7 +135,8 @@ $\sqrt{3^2 + 4^2}=5$。
         *   **等腰三角形**：两条边相等，两底角相等。
 
     *   **相似三角形**：对应角相等，对应边成比例。若
-$\triangle ABC$与$\triangle DEF$相似，且
+$\triangle ABC$与
+$\triangle DEF$相似，且
 $\frac{AB}{DE}=\frac{BC}{EF}=\frac{AC}{DF}=k$，则称相似比为
 $k$。在 SAT 考试中，常利用相似三角形的性质来求解边长或角度。
 
