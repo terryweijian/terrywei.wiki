@@ -93,29 +93,32 @@ To solve this problem, we need to calculate the total number of messages sent by
 
 ### Step 1: Calculate the number of messages Armand sent
 
-Armand sent $  m  $ text messages each hour for 5 hours. So the total number of messages he sent is:
-$  5 \times m=5m  $
+Armand sent 
+$m$ text messages each hour for 5 hours. So the total number of messages he sent is:
+$5 \times m=5m$
 
 ### Step 2: Calculate the number of messages Tyrone sent
 
-Tyrone sent $  p  $ text messages each hour for 4 hours. So the total number of messages he sent is:
-$  4\times p = 4p  $
+Tyrone sent 
+$p$ text messages each hour for 4 hours. So the total number of messages he sent is:
+$4\times p = 4p$
 
 ### Step 3: Find the total number of messages sent by both
 
 Add the number of messages sent by Armand and Tyrone:
 
 Total messages = Messages sent by Armand + Messages sent by Tyrone = 
-$  5m+4p  $
+$5m+4p$
 
 Thus, the expression representing the total number of messages is 
-$  \boldsymbol{5m + 4p}  $, which corresponds to option C.
+$\boldsymbol{5m + 4p}$, which corresponds to option C.
 
 
 *******************************************************************
 4.  Kathy is a repair technician for a phone company. Each week, she receives a batch of phones that need repairs. The number of phones that she has left to fix at the end of each day can be estimated with the equation 
-$P = 108 - 23d  $, where 
-$P  $ is the number of phones left and $  d  $ is the number of days she has worked that week. What is the meaning of the value 108 in this equation?
+$P = 108 - 23d$, where 
+$P$ is the number of phones left and 
+$d$ is the number of days she has worked that week. What is the meaning of the value 108 in this equation?
 
     A) Kathy will complete the repairs within 108 days.
 
@@ -130,19 +133,20 @@ To determine the meaning of the value 108 in the equation, we analyze the equati
 ### Step 1: Understand the variables in the equation
 
 The equation is 
-$P = 108 - 23d  $, where 
-$P  $ represents the number of phones left to fix at the end of each day, and $  d  $ represents the number of days Kathy has worked that week.
+$P = 108 - 23d$, where 
+$P$ represents the number of phones left to fix at the end of each day, and 
+$d$ represents the number of days Kathy has worked that week.
 
 ### Step 2: Analyze the equation at the start of the week
 
 At the start of the week, Kathy has not worked any days yet, so 
-$d = 0  $. Substitute 
-$d = 0  $ into the equation:
-$P = 108-23\times0=108 - 0=108  $
+$d = 0$. Substitute 
+$d = 0$ into the equation:
+$P = 108-23\times0=108 - 0=108$
 
 When 
-$d = 0  $ (no days worked), 
-$P = 108  $, which means the number of phones left to fix at the beginning of the week is 108. This is the initial number of phones Kathy has to repair each week.
+$d = 0$ (no days worked), 
+$P = 108$, which means the number of phones left to fix at the beginning of the week is 108. This is the initial number of phones Kathy has to repair each week.
 
 ### Step 3: Evaluate the options
 
@@ -151,7 +155,8 @@ $P = 108  $, which means the number of phones left to fix at the beginning of th
 *   Option A is incorrect because the equation doesn't indicate the total time to complete repairs in terms of 108 days.
 
 *   Option B is correct because when 
-$d = 0  $, $  P = 108  $, representing the starting number of phones to fix each week.
+$d = 0$, 
+$P = 108$, representing the starting number of phones to fix each week.
 
 *   Option C and D are incorrect because 23, not 108, represents the rate at which Kathy repairs phones per day (since each day the number of phones left decreases by 23).
 
