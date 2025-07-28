@@ -26,3 +26,127 @@ $$\(\bar{x}=\frac{x_{1}f_{1} + x_{2}f_{2}+\cdots + x_{n}f_{n}}{f_{1}+f_{2}+\cdot
 
 3.
 ![](https://github.com/terryweijian/terrywei/blob/main/SAT_Math_03.jpg)
+# 统计数据中均值、中位数和范围的变化
+
+### Step-by-Step Explanation and Answer
+
+
+
+1.  **Understand the Statistical Concepts**
+
+*   **Mean**: The mean is the average of a set of numbers. It is calculated by summing all the values and dividing by the number of values. The formula is $\bar{x}=\frac{\sum_{i = 1}^{n}x_{i}}{n}$, where $x_{i}$ are the individual values and $n$ is the number of values.
+
+*   **Median**: The median is the middle value of a data set when the values are arranged in ascending or descending order. If there is an odd number of values, the median is the middle number. If there is an even number of values, the median is the average of the two middle numbers.
+
+*   **Range**: The range is the difference between the maximum and minimum values in a data set. The formula is $Range = Max - Min$.
+
+1.  **Calculate the Original Statistics**
+
+*   **Original Data Set**: 
+$8, 9, 9, 9, 10, 10, 11, 11, 12, 12, 12, 12, 13, 13, 13, 14, 14, 15, 15, 16, 24$
+
+*   **Mean**:
+
+
+    *   Sum of the original data: 
+$8 + 9\times3+10\times2 + 11\times2+12\times4+13\times3+14\times2+15\times2+16 + 24$
+
+    *   
+$=8 + 27+20 + 22+48+39+28+30+16 + 24$
+
+    *   
+$=262$
+
+    *   Number of values 
+$n = 21$
+
+    *   Mean
+$=\frac{262}{21}\approx12.476$
+
+*   **Median**:
+
+
+    *   Since there are 
+$21$ values (odd number), the median is the 
+$11^{th}$ value when arranged in order. The 
+$11^{th}$ value is $12$.
+
+*   **Range**:
+
+
+    *   Maximum value 
+$= 24$, minimum value 
+$= 8$
+
+    *   Range
+$=24 - 8=16$
+
+1.  **Calculate the Statistics After Removing the Outlier (24)**
+
+*   **New Data Set**: 
+$8, 9, 9, 9, 10, 10, 11, 11, 12, 12, 12, 12, 13, 13, 13, 14, 14, 15, 15, 16$
+
+*   **Mean**:
+
+
+    *   Sum of the new data: 
+$262- 24=238$
+
+    *   Number of values 
+$n = 20$
+
+    *   Mean
+$=\frac{238}{20} = 11.9$
+
+    *   Change in mean: 
+$12.476-11.9 = 0.576$
+
+*   **Median**:
+
+
+    *   Since there are 
+$20$ values (even number), the median is the average of the 
+$10^{th}$ and 
+$11^{th}$ values. The 
+$10^{th}$ and 
+$11^{th}$ values are both 
+$12$, so the median is 
+$\frac{12 + 12}{2}=12$.
+
+    *   Change in median: 
+$12 - 12 = 0$
+
+*   **Range**:
+
+
+    *   Maximum value 
+$= 16$, minimum value 
+$= 8$
+
+    *   Range
+$=16 - 8 = 8$
+
+    *   Change in range: 
+$16-8 = 8$
+
+1.  **Compare the Changes**
+
+*   The mean changes by approximately 
+$0.576$, the median changes by 
+$0$, and the range changes by 
+$8$.
+
+So, the range changes the most. The answer is C.
+
+### Background Knowledge of Statistical Concepts
+
+
+
+*   **Mean**: It is a measure of central tendency that is sensitive to extreme values (outliers). An outlier can pull the mean in the direction of the outlier. In this case, the large value of 
+$24$ increased the original mean, and removing it decreased the mean.
+
+*   **Median**: It is also a measure of central tendency but is less sensitive to outliers. This is because it only depends on the middle value(s) of the data set. As long as the middle position(s) are not affected by the outlier, the median remains relatively stable. Here, removing the outlier did not change the median since the middle values stayed the same.
+
+*   **Range**: It is a measure of dispersion (spread) of the data. It is highly sensitive to outliers because it is calculated using only the maximum and minimum values. A single extreme value can greatly increase or decrease the range, as seen in this problem where removing the outlier 
+$24$ significantly reduced the range.
+
