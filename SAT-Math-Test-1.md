@@ -162,3 +162,160 @@ $P = 108$, representing the starting number of phones to fix each week.
 
 Thus, the meaning of the value 108 is that Kathy starts each week with 108 phones to fix, which corresponds to option B.
 
+********************************************************************
+
+### 5. Problem Content
+
+$(x^2y - 3y^2 + 5xy^2) - (-x^2y + 3xy^2 - 3y^2)$
+
+Which of the following is equivalent to the expression above?
+
+A) 
+$4x^2y^2$
+
+B) 
+$8xy^2 - 6y^2$
+
+C) 
+$2x^2y + 2xy^2$
+
+D) 
+$2x^2y + 8xy^2 - 6y^2$
+
+### Solution Process
+
+To determine the equivalent expression, we need to simplify the given algebraic expression step by step.
+
+
+
+1.  **Remove the parentheses**
+
+    When removing the parentheses preceded by a minus sign, we change the sign of each term inside the parentheses:
+
+
+1.  **Combine like terms**
+
+*   For the 
+$x^2y$ terms: 
+$x^2y + x^2y = 2x^2y$
+
+*   For the 
+$xy^2$ terms: 
+$5xy^2 - 3xy^2 = 2xy^2$
+
+*   For the 
+$y^2$ terms: 
+$-3y^2 + 3y^2 = 0$ (these terms cancel out)
+
+After combining like terms, the simplified expression is 
+$2x^2y + 2xy^2$.
+
+### Conclusion
+
+The expression equivalent to the original one is option C.
+
+$\boxed{C}$
+
+******************************************************************
+
+6>     $h = 3a + 28.6$
+
+A pediatrician uses the model above to estimate the height $h$ of a boy, in inches, in terms of the boy’s age $a$, in years, between the ages of 2 and 5. Based on the model, what is the estimated increase, in inches, of a boy’s height each year?
+
+A) 3
+
+B) 5.7
+
+C) 9.5
+
+D) 14.3
+
+### Solution Process for New Problem 1
+
+The given model is a linear equation in the form 
+$h = ma + b$, where:
+
+  
+$h$ is the height of the boy in inches (dependent variable),
+ 
+$a$ is the age of the boy in years (independent variable),
+ 
+$m$ represents the slope, which indicates the rate of change of height with respect to age (i.e., the increase in height per year),
+ 
+$b$ is the y-intercept, representing the estimated height when the age 
+$a = 0$.
+
+In the equation 
+$h = 3a + 28.6$, comparing it with the standard linear form 
+$h = ma + b$, we can identify that the slope $m = 3$. This slope value directly corresponds to the estimated increase in the boy’s height each year.
+
+
+
+The estimated increase in a boy’s height each year is 3 inches, which matches option A.
+
+$\boxed{A}$
+
+*****************************************************************************
+7>
+
+$m = \frac{\left(\frac{r}{1,200}\right)\left(1 + \frac{r}{1,200}\right)^N}{\left(1 + \frac{r}{1,200}\right)^N - 1}P$
+
+The formula above gives the monthly payment 
+$m$ needed to pay off a loan of 
+$P$ dollars at 
+$r$ percent annual interest over
+ $N$ months. Which of the following gives 
+$P$ in terms of 
+$m, r,$ and 
+$N$?
+
+A) 
+$P = \frac{\left(\frac{r}{1,200}\right)\left(1 + \frac{r}{1,200}\right)^N}{\left(1 + \frac{r}{1,200}\right)^N - 1}m$
+
+B) 
+$P = \frac{\left(1 + \frac{r}{1,200}\right)^N - 1}{\left(\frac{r}{1,200}\right)\left(1 + \frac{r}{1,200}\right)^N}m$
+
+C) 
+$P = \left(\frac{r}{1,200}\right)m$
+
+D) 
+$P = \left(\frac{1,200}{r}\right)m$
+
+### Solution Process for New Problem 2
+
+To find $P$ in terms of 
+$m$, 
+$r$, and 
+$N$, we need to rearrange the given formula. Let's denote 
+$k = \frac{r}{1,200}$ to simplify the notation. The original formula becomes:
+
+$m = \frac{k(1 + k)^N}{(1 + k)^N - 1}P$
+
+To solve for 
+$P$, we first multiply both sides of the equation by the denominator 
+$(1 + k)^N - 1$:
+
+$m \cdot [(1 + k)^N - 1] = k(1 + k)^N \cdot P$
+
+Next, divide both sides by $k(1 + k)^N$ to isolate 
+$P$:
+
+$P = \frac{(1 + k)^N - 1}{k(1 + k)^N} \cdot m$
+
+Substituting back 
+$k = \frac{r}{1,200}$, we get:
+
+$P = \frac{\left(1 + \frac{r}{1,200}\right)^N - 1}{\left(\frac{r}{1,200}\right)\left(1 + \frac{r}{1,200}\right)^N}m$
+
+
+
+The expression that gives 
+$P$ in terms of 
+$m$, 
+$r$, and 
+$N$ is option B.
+
+$\boxed{B}$
+
+
+
