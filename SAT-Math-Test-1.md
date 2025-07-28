@@ -316,6 +316,82 @@ $r$, and
 $N$ is option B.
 
 $\boxed{B}$
+************************************************************
+### Problem 8
 
+If 
+$\dfrac{a}{b} = 2$, what is the value of 
+$\dfrac{4b}{a}$?
+
+A) 0
+
+B) 1
+
+C) 2
+
+D) 4
+
+### Solution
+
+We are given that 
+$\dfrac{a}{b} = 2$. To find the value of 
+$\dfrac{4b}{a}$, we can start by analyzing the relationship between 
+$\dfrac{a}{b}$ and 
+$\dfrac{b}{a}$.
+
+Notice that 
+$\dfrac{b}{a}$ is the **reciprocal** of 
+$\dfrac{a}{b}$. For any non - zero numbers 
+$a$ and 
+$b$, if 
+$\dfrac{a}{b}=k$, then 
+$\dfrac{b}{a}=\dfrac{1}{k}$.
+
+Since 
+$\dfrac{a}{b} = 2$, its reciprocal 
+$\dfrac{b}{a}=\dfrac{1}{2}$.
+
+Now, we need to find $\dfrac{4b}{a}$. We can rewrite this expression as 
+$4\times\dfrac{b}{a}$.
+
+We already know that 
+$\dfrac{b}{a}=\dfrac{1}{2}$, so substituting this value in, we get:
+$4\times\dfrac{b}{a}=4\times\dfrac{1}{2}=2$.
+
+So the value of 
+$\dfrac{4b}{a}$ is 2, and the answer is C.
+
+*********************************************************
+### Problem 10
+
+The equations are:
+$b = 2.35 + 0.25x$
+$c = 1.75 + 0.40x$
+
+$b$ and 
+$c$ are the price per pound (in dollars) of beef and chicken, respectively, 
+$x$ weeks after July 1. What was the price of beef when 
+$b = c$?
+
+A) $2.60  
+B) $2.85
+
+C) $2.95  
+D) $3.35
+
+### Concise Solution
+
+Set 
+$b = c$:$2.35 + 0.25x=1.75 + 0.40x$
+
+Solve for 
+$x$:$2.35-1.75=0.40x - 0.25x$$0.60 = 0.15x$
+$x=\frac{0.60}{0.15}=4$
+
+Find 
+$b$ when 
+$x = 4$:$b=2.35+0.25\times4=2.35 + 1.00=3.35$
+
+Answer: D
 
 
