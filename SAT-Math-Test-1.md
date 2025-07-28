@@ -390,8 +390,50 @@ $x=\frac{0.60}{0.15}=4$
 
 Find 
 $b$ when 
-$x = 4$:$b=2.35+0.25\times4=2.35 + 1.00=3.35$
+$x = 4$:
+$b=2.35+0.25\times4=2.35 + 1.00=3.35$
 
 Answer: D
 
+**********************************************************
+### Problem11
 
+A line in the xy-plane passes through the origin and has a slope of 1/7. Which of the following points lies on the line?
+
+A) (0, 7)
+
+B) (1, 7)
+
+C) (7, 7)
+
+D) (14, 2)
+
+### Concise Solution
+
+The equation of a line through the origin with slope 
+$m$ is 
+$y=mx$. Here, 
+$m = \frac{1}{7}$, so the line equation is 
+$y=\frac{1}{7}x$.
+
+Check each point:
+
+
+
+*   A) 
+$7=\frac{1}{7}\times0$? 
+$7\neq0$ (No)
+
+*   B) 
+$7=\frac{1}{7}\times1$? 
+$7\neq\frac{1}{7}$ (No)
+
+*   C) 
+$7=\frac{1}{7}\times7$? 
+$7\neq1$ (No)
+
+*   D) 
+$2=\frac{1}{7}\times14$? 
+$2 = 2$ (Yes)
+
+Answer: D
